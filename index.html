@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sacred Grove Resort Sohra - A digital detox retreat in Cherrapunji, Meghalaya.">
+    <title>Sacred Grove Resort Sohra | Digital Detox Retreat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!--
+IMAGE MAPPING GUIDE:
+hero.jpg      → Main cinematic view of resort/hills
+villa1.jpg    → Hillside Villa shot
+villa2.jpg    → Riverside Villa shot  
+pool.jpg      → Infinity pool with view
+dining.jpg    → Restaurant/bar interior
+bonfire.jpg   → Evening bonfire area
+river.jpg     → Riverfront access
+trail.jpg     → Hiking trail
+waterfall.jpg → Waterfall image
+-->
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo"><span class="logo-text">Sacred Grove</span><span
+                    class="logo-subtext">Sohra</span></a>
+            <button class="nav-toggle" id="navToggle"
+                aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#detox" class="nav-link">The Promise</a></li>
+                <li><a href="#villas" class="nav-link">Villas</a></li>
+                <li><a href="#amenities" class="nav-link">Amenities</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#experiences" class="nav-link">Experiences</a></li>
+                <li><a href="#booking" class="nav-link nav-cta">Book Now</a></li>
+                <li><a href="https://www.instagram.com/sacredgrove_sohra?igsh=MXd6Y3E3NmNrcW50dA==" target="_blank"
+                        rel="noopener" class="nav-social" aria-label="Instagram"><svg width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Quiet Mode Toggle -->
+    <button class="quiet-mode-toggle" id="quietModeToggle" aria-label="Toggle quiet mode">
+        <svg class="icon-motion" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M12 6v6l4 2"></path>
+        </svg>
+        <svg class="icon-quiet" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2">
+            <path d="M18.36 6.64a9 9 0 1 1-12.73 0"></path>
+            <line x1="12" y1="2" x2="12" y2="12"></line>
+        </svg>
+    </button>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg"><img src="hero.jpg" alt="Sacred Grove Resort" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">Digital Detox Retreat</div>
+            <h1 class="hero-title"><span class="line">Unplug.</span><span class="line">Reconnect.</span></h1>
+            <p class="hero-subtitle">Sacred wilderness in Sohra, Cherrapunji</p>
+            <p class="hero-tagline"><span class="tagline-icon"><svg width="16" height="16" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18.36 6.64a9 9 0 1 1-12.73 0"></path>
+                        <line x1="12" y1="2" x2="12" y2="12"></line>
+                    </svg></span>No Wi-Fi. Limited network. True digital detox.</p>
+            <div class="hero-ctas"><a href="#booking" class="btn btn-primary">Check Availability</a><a href="#villas"
+                    class="btn btn-secondary">Explore Villas</a></div>
+        </div>
+        <div class="scroll-indicator"><span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Digital Detox Section -->
+    <section class="section detox-section" id="detox">
+        <div class="container">
+            <div class="section-header"><span class="section-tag">The Promise</span>
+                <h2 class="section-title">Embrace the Silence</h2>
+                <p class="section-subtitle">15 acres of riverside wilderness designed for those seeking solitude and
+                    genuine disconnection.</p>
+            </div>
+            <div class="detox-grid">
+                <div class="detox-card">
+                    <div class="detox-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5">
+                            <path d="M18.36 6.64a9 9 0 1 1-12.73 0"></path>
+                            <line x1="12" y1="2" x2="12" y2="12"></line>
+                        </svg></div>
+                    <h3>No Wi-Fi in Rooms</h3>
+                    <p>Your villa is a sanctuary. No screens, no pings—just the sound of rain on leaves.</p>
+                </div>
+                <div class="detox-card">
+                    <div class="detox-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5">
+                            <rect x="5" y="2" width="14" height="20" rx="2"></rect>
+                            <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                        </svg></div>
+                    <h3>Zero Cellular Network</h3>
+                    <p>Deep in the Khasi hills, modern signals fade. Limited reception near reception only.</p>
+                </div>
+                <div class="detox-card">
+                    <div class="detox-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M12 6v6l4 2"></path>
+                        </svg></div>
+                    <h3>Time Slows Down</h3>
+                    <p>Without notifications, rediscover nature's rhythm—sunrise to sunset, rain to mist.</p>
+                </div>
+                <div class="detox-card">
+                    <div class="detox-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5">
+                            <path
+                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                            </path>
+                        </svg></div>
+                    <h3>Reconnect with Self</h3>
+                    <p>Read, meditate, walk, or simply be. Remember who you are beyond devices.</p>
+                </div>
+            </div>
+            <div class="detox-notice">
+                <div class="notice-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="8" x2="12" y2="12"></line>
+                        <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                    </svg></div>
+                <div class="notice-content"><strong>Good to know:</strong> Sacred Grove is designed for rest. If you
+                    require constant connectivity for work, this may not be ideal. Embrace the pause.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Villas Section -->
+    <section class="section villas-section" id="villas">
+        <div class="container">
+            <div class="section-header"><span class="section-tag">Accommodations</span>
+                <h2 class="section-title">30 Private Sanctuaries</h2>
+                <p class="section-subtitle">Minimalist villas designed for solitude, each offering a unique perspective
+                    of Meghalaya's wilderness.</p>
+            </div>
+            <div class="villas-grid">
+                <article class="villa-card">
+                    <div class="villa-image"><img src="room1.png" alt="Hillside Villa" loading="lazy">
+                        <div class="villa-badge">From ₹8,200/night</div>
+                    </div>
+                    <div class="villa-content">
+                        <h3>Hillside Villas</h3>
+                        <p>Perched on gentle slopes with panoramic views of the rolling Khasi hills.</p>
+                        <ul class="villa-features">
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                </svg>Private balcony</li>
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="5"></circle>
+                                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                                </svg>Sunrise views</li>
+                        </ul><button class="btn btn-outline villa-details-btn" data-villa="hillside">View
+                            Details</button>
+                    </div>
+                </article>
+                <article class="villa-card villa-featured">
+                    <div class="villa-image"><img src="room2.png" alt="Riverside Villa" loading="lazy">
+                        <div class="villa-badge">From ₹15,000/night</div>
+                        <div class="villa-tag">~865 sq ft</div>
+                    </div>
+                    <div class="villa-content">
+                        <h3>Riverside Villas</h3>
+                        <p>Our signature retreats along the riverbank. Fall asleep to the murmur of water.</p>
+                        <ul class="villa-features">
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                </svg>Mountain views</li>
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                                </svg>Bathtub</li>
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                                </svg>River sounds</li>
+                        </ul><button class="btn btn-primary villa-details-btn" data-villa="riverside">View
+                            Details</button>
+                    </div>
+                </article>
+            </div>
+            <div class="pricing-note">
+                <p>Rates range from <strong>₹8,200 – ₹21,000 per night</strong> depending on villa type and season.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section class="section amenities-section" id="amenities">
+        <div class="container">
+            <div class="section-header"><span class="section-tag">Facilities</span>
+                <h2 class="section-title">Thoughtful Comforts</h2>
+                <p class="section-subtitle">Every amenity designed to enhance your connection with nature.</p>
+            </div>
+            <div class="bento-grid">
+                <div class="bento-item bento-large"><img src="pool.jpg" alt="Infinity Pool" loading="lazy">
+                    <div class="bento-content">
+                        <h3>Infinity Pool</h3>
+                        <p>Stunning outdoor pool with panoramic mountain views and comfortable loungers.</p>
+                    </div>
+                </div>
+                <div class="bento-item"><img src="lounge4.jpg" alt="Resort Lounge" loading="lazy">
+                    <div class="bento-content">
+                        <h3>The Lounge</h3>
+                        <p>Elegant common spaces with artisanal pendant lights and lush greenery.</p>
+                    </div>
+                </div>
+                <div class="bento-item"><img src="dining.png" alt="Dining Area" loading="lazy">
+                    <div class="bento-content">
+                        <h3>Private Dining</h3>
+                        <p>Intimate dining spaces with handcrafted rattan lighting and wooden furnishings.</p>
+                    </div>
+                </div>
+                <div class="bento-item"><img src="sitting.jpg" alt="Sitting Area" loading="lazy">
+                    <div class="bento-content">
+                        <h3>Relaxation Spaces</h3>
+                        <p>Cozy corners throughout the resort designed for quiet contemplation.</p>
+                    </div>
+                </div>
+                <div class="bento-item"><img src="lounge1.jpg" alt="Lounge Interior" loading="lazy">
+                    <div class="bento-content">
+                        <h3>Premium Interiors</h3>
+                        <p>Thoughtfully designed spaces with natural elements and warm lighting.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section class="section gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header"><span class="section-tag">Gallery</span>
+                <h2 class="section-title">A Visual Journey</h2>
+                <p class="section-subtitle">Explore every corner of Sacred Grove through our curated collection.</p>
+            </div>
+
+            <!-- Gallery Filter -->
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="exterior">Exterior</button>
+                <button class="filter-btn" data-filter="rooms">Rooms</button>
+                <button class="filter-btn" data-filter="lounge">Lounge</button>
+                <button class="filter-btn" data-filter="dining">Dining & Bar</button>
+                <button class="filter-btn" data-filter="pool">Pool</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid">
+                <!-- Exterior Images -->
+                <div class="gallery-item" data-category="exterior">
+                    <img src="IMG_2223.PNG" alt="Villa Row" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>The Villas</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="exterior">
+                    <img src="IMG_2224.PNG" alt="Resort Road" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Resort Grounds</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="exterior">
+                    <img src="IMG_2225.PNG" alt="Panoramic View" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Hillside View</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="exterior">
+                    <img src="IMG_2242.PNG" alt="Outdoor Seating" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Stone Terrace</span>
+                    </div>
+                </div>
+
+                <!-- Room Images -->
+                <div class="gallery-item" data-category="rooms">
+                    <img src="IMG_2226.PNG" alt="Premium Bedroom" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Premium Suite</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="rooms">
+                    <img src="room1.png" alt="Modern Room" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Hillside Room</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="rooms">
+                    <img src="room2.png" alt="Riverside Room" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Riverside Suite</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="rooms">
+                    <img src="IMG_2239.PNG" alt="Villa Interior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>In-Room Dining</span>
+                    </div>
+                </div>
+
+                <!-- Lounge Images -->
+                <div class="gallery-item" data-category="lounge">
+                    <img src="IMG_2231.PNG" alt="Main Lounge" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>The Lounge</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="lounge">
+                    <img src="IMG_2230.PNG" alt="Lounge Seating" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Cane Furniture</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="lounge">
+                    <img src="IMG_2232.PNG" alt="Wide Lounge View" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Relaxation Area</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="lounge">
+                    <img src="IMG_2233.PNG" alt="Pendant Lights" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Natural Light</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="lounge">
+                    <img src="IMG_2240.PNG" alt="Evening Lounge" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Evening Ambiance</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="lounge">
+                    <img src="IMG_2241.PNG" alt="Lounge Overview" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Grand Lounge</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="lounge">
+                    <img src="IMG_2228.PNG" alt="Sitting Area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Cozy Corner</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="lounge">
+                    <img src="IMG_2238.PNG" alt="Comfortable Seating" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Comfort Zone</span>
+                    </div>
+                </div>
+
+                <!-- Dining & Bar Images -->
+                <div class="gallery-item" data-category="dining">
+                    <img src="IMG_2221.PNG" alt="Bar Area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>The Bar</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="dining">
+                    <img src="IMG_2236.PNG" alt="Private Dining" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Private Dining</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="dining">
+                    <img src="IMG_2237.PNG" alt="Decor Detail" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Artisan Decor</span>
+                    </div>
+                </div>
+
+                <!-- Pool Images -->
+                <div class="gallery-item" data-category="pool">
+                    <img src="pool.jpg" alt="Infinity Pool" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Infinity Pool</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="pool">
+                    <img src="IMG_2234.PNG" alt="Pool View" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Pool & Mountains</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiences Section -->
+    <section class="section experiences-section" id="experiences">
+        <div class="container">
+            <div class="section-header"><span class="section-tag">Journey</span>
+                <h2 class="section-title">Curated Experiences</h2>
+                <p class="section-subtitle">Every moment here is an invitation to explore, reflect, and be present.</p>
+            </div>
+            <div class="experiences-timeline">
+                <div class="experience-card">
+                    <div class="exp-number">01</div>
+                    <div class="exp-image"><img src="trail.jpg" alt="Hiking trail" loading="lazy"></div>
+                    <div class="exp-content">
+                        <h3>Hiking Trails</h3>
+                        <p>Winding paths through ancient forests and rolling grasslands.</p>
+                    </div>
+                </div>
+                <div class="experience-card">
+                    <div class="exp-number">02</div>
+                    <div class="exp-image"><img src="pool.jpg" alt="Pool access" loading="lazy"></div>
+                    <div class="exp-content">
+                        <h3>Pool & Relaxation</h3>
+                        <p>Take a refreshing dip in the infinity pool with mountain views.</p>
+                    </div>
+                </div>
+                <div class="experience-card">
+                    <div class="exp-number">03</div>
+                    <div class="exp-image"><img src="hero.jpg" alt="Sunrise" loading="lazy"></div>
+                    <div class="exp-content">
+                        <h3>Sunrise Moments</h3>
+                        <p>Watch the sun paint the valleys gold. Rise with nature.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Nearby Wonders -->
+    <section class="section nearby-section" id="nearby">
+        <div class="container">
+            <div class="section-header"><span class="section-tag">Explore</span>
+                <h2 class="section-title">Nearby Wonders</h2>
+                <p class="section-subtitle">Meghalaya's legendary waterfalls are just moments away.</p>
+            </div>
+            <div class="nearby-grid">
+                <div class="nearby-card">
+                    <div class="nearby-image"><img src="waterfall1.png" alt="Dainthlen Waterfall" loading="lazy"></div>
+                    <div class="nearby-content">
+                        <div class="nearby-distance">~3 km away</div>
+                        <h3>Dainthlen Waterfall</h3>
+                        <p>A sacred waterfall steeped in Khasi legend.</p><a
+                            href="https://www.google.com/maps/search/Dainthlen+Waterfall+Cherrapunji+Meghalaya"
+                            target="_blank" rel="noopener" class="btn btn-outline btn-small"><svg width="16" height="16"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>Open in Maps</a>
+                    </div>
+                </div>
+                <div class="nearby-card">
+                    <div class="nearby-image"><img src="waterfall2.png" alt="Nohkalikai Falls" loading="lazy"></div>
+                    <div class="nearby-content">
+                        <div class="nearby-distance">~15 km away</div>
+                        <h3>Nohkalikai Falls</h3>
+                        <p>India's tallest plunge waterfall at 1,115 feet.</p><a
+                            href="https://www.google.com/maps/search/Nohkalikai+Falls+Cherrapunji+Meghalaya"
+                            target="_blank" rel="noopener" class="btn btn-outline btn-small"><svg width="16" height="16"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>Open in Maps</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="section location-section" id="location">
+        <div class="container">
+            <div class="location-wrapper">
+                <div class="location-content">
+                    <span class="section-tag">Getting Here</span>
+                    <h2 class="section-title">Find Your Way</h2>
+                    <div class="location-details">
+                        <div class="location-item">
+                            <div class="loc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg></div>
+                            <div class="loc-text"><strong>Address</strong>
+                                <p>Raitkteng Sohra, East Khasi Hills, Meghalaya 793108</p>
+                            </div>
+                        </div>
+                        <div class="location-item">
+                            <div class="loc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg></div>
+                            <div class="loc-text"><strong>From Shillong</strong>
+                                <p>~51 km • Approximately 1 hour 40 minutes</p>
+                            </div>
+                        </div>
+                        <div class="location-item">
+                            <div class="loc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                </svg></div>
+                            <div class="loc-text"><strong>From Sohra Centre</strong>
+                                <p>~2.2 km • Just 5 minutes drive</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://www.google.com/maps/search/Sacred+Grove+Resort+Sohra+Cherrapunji+Meghalaya"
+                        target="_blank" rel="noopener" class="btn btn-primary"><svg width="18" height="18"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>Get Directions</a>
+                </div>
+                <div class="travel-tips">
+                    <div class="tips-card">
+                        <div class="tips-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3">
+                                </path>
+                            </svg></div>
+                        <h4>Travel Tips</h4>
+                        <ul>
+                            <li>Network signal may drop—inform family beforehand</li>
+                            <li>Carry essentials; nearest pharmacy is in Sohra</li>
+                            <li>Roads can be misty—start early if driving</li>
+                            <li>Download offline maps before leaving Shillong</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="section booking-section" id="booking">
+        <div class="container">
+            <div class="booking-wrapper">
+                <div class="booking-info">
+                    <span class="section-tag">Reservations</span>
+                    <h2 class="section-title">Begin Your Retreat</h2>
+                    <p>Ready to unplug? Share your details and we'll help you plan the perfect escape.</p>
+                    <div class="booking-details">
+                        <div class="detail-item">
+                            <div class="detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg></div>
+                            <div><strong>Check-in</strong><span>2:00 PM</span></div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg></div>
+                            <div><strong>Check-out</strong><span>12:00 PM</span></div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <line x1="12" y1="1" x2="12" y2="23"></line>
+                                    <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                                </svg></div>
+                            <div><strong>Rates</strong><span>₹8,200 – ₹21,000/night</span></div>
+                        </div>
+                    </div>
+                    <div class="contact-options">
+                        <a href="tel:+918413804402" class="contact-link"><svg width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z">
+                                </path>
+                            </svg>+91 84138 04402</a>
+                        <a href="mailto:frontdesk@sacredgrove.co.in" class="contact-link"><svg width="20" height="20"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>frontdesk@sacredgrove.co.in</a>
+                    </div>
+                </div>
+                <form class="booking-form" id="bookingForm">
+                    <div class="form-row">
+                        <div class="form-group"><label for="name">Full Name *</label><input type="text" id="name"
+                                name="name" required placeholder="Your name"></div>
+                        <div class="form-group"><label for="phone">Phone *</label><input type="tel" id="phone"
+                                name="phone" required placeholder="+91 XXXXX XXXXX"></div>
+                    </div>
+                    <div class="form-group"><label for="email">Email *</label><input type="email" id="email"
+                            name="email" required placeholder="your@email.com"></div>
+                    <div class="form-row">
+                        <div class="form-group"><label for="checkin">Check-in *</label><input type="date" id="checkin"
+                                name="checkin" required></div>
+                        <div class="form-group"><label for="checkout">Check-out *</label><input type="date"
+                                id="checkout" name="checkout" required></div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group"><label for="villaType">Villa Preference</label><select id="villaType"
+                                name="villaType">
+                                <option value="">Select type</option>
+                                <option value="Hillside Villa">Hillside Villa</option>
+                                <option value="Riverside Villa">Riverside Villa</option>
+                                <option value="No preference">No preference</option>
+                            </select></div>
+                        <div class="form-group"><label for="guests">Guests</label><select id="guests" name="guests">
+                                <option value="1">1</option>
+                                <option value="2" selected>2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5+">5+</option>
+                            </select></div>
+                    </div>
+                    <div class="form-group"><label for="message">Special Requests</label><textarea id="message"
+                            name="message" rows="3" placeholder="Any special requests..."></textarea></div>
+                    <div class="form-actions"><button type="submit" class="btn btn-primary btn-large"><svg width="20"
+                                height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                            </svg>Send via WhatsApp</button><a href="mailto:frontdesk@sacredgrove.co.in"
+                            class="btn btn-outline btn-large">Email Us</a></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq-section" id="faq">
+        <div class="container">
+            <div class="section-header"><span class="section-tag">Questions</span>
+                <h2 class="section-title">Frequently Asked</h2>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>Is there really no
+                            internet or phone signal?</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg></button>
+                    <div class="faq-answer">
+                        <p>Correct. No Wi-Fi in rooms and cellular network is extremely limited. You may get brief
+                            signal near reception. This is intentional for complete digital detox.</p>
+                    </div>
+                </div>
+                <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>What are the check-in and
+                            check-out times?</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg></button>
+                    <div class="faq-answer">
+                        <p>Check-in: 2:00 PM, Check-out: 12:00 PM. Early/late options may be possible—contact us in
+                            advance.</p>
+                    </div>
+                </div>
+                <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>What is your cancellation
+                            policy?</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg></button>
+                    <div class="faq-answer">
+                        <p>Policies vary by season. Generally, 7+ days before check-in receives full refund. Contact our
+                            team for specifics.</p>
+                    </div>
+                </div>
+                <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>What activities are
+                            available?</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg></button>
+                    <div class="faq-answer">
+                        <p>Hiking trails, riverfront access, bonfires, infinity pool, indoor games, and quiet solitude.
+                            Restaurant serves Indian and Chinese cuisine.</p>
+                    </div>
+                </div>
+                <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>When is the best time to
+                            visit?</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg></button>
+                    <div class="faq-answer">
+                        <p>Year-round. Each season offers unique experience—from misty monsoons to clear winter skies.
+                            Contact us to learn more.</p>
+                    </div>
+                </div>
+                <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>Is Sacred Grove suitable
+                            for children?</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg></button>
+                    <div class="faq-answer">
+                        <p>Yes, families welcome. Note the lack of connectivity and supervise children near pool and
+                            riverfront.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo"><span class="logo-text">Sacred Grove</span><span
+                            class="logo-subtext">Sohra</span></div>
+                    <p class="footer-tagline">A digital detox retreat in Meghalaya's sacred wilderness. Unplug from the
+                        world. Reconnect with yourself.</p>
+                    <div class="footer-social"><a
+                            href="https://www.instagram.com/sacredgrove_sohra?igsh=MXd6Y3E3NmNrcW50dA==" target="_blank"
+                            rel="noopener" aria-label="Instagram"><svg width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg></a><a
+                            href="https://wa.me/918413804402?text=Hi%20Sacred%20Grove%20Resort%20Sohra%2C%20I'd%20like%20to%20check%20availability%20and%20rates%20for%20my%20dates."
+                            target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="22" height="22"
+                                viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                            </svg></a></div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#detox">The Promise</a></li>
+                        <li><a href="#villas">Villas</a></li>
+                        <li><a href="#amenities">Amenities</a></li>
+                        <li><a href="#experiences">Experiences</a></li>
+                        <li><a href="#nearby">Nearby</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <address>
+                        <p>Raitkteng Sohra,<br>East Khasi Hills,<br>Meghalaya 793108</p>
+                        <p><a href="tel:+918413804402">+91 84138 04402</a></p>
+                        <p><a href="mailto:frontdesk@sacredgrove.co.in">frontdesk@sacredgrove.co.in</a></p>
+                    </address>
+                </div>
+                <div class="footer-hours">
+                    <h4>Timings</h4>
+                    <p><strong>Check-in:</strong> 2:00 PM</p>
+                    <p><strong>Check-out:</strong> 12:00 PM</p>
+                    <p><strong>Reservations:</strong> 9 AM – 9 PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Sacred Grove Resort Sohra. All rights reserved.</p>
+                <p class="footer-note">Embrace the silence. Leave the digital world behind.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/918413804402?text=Hi%20Sacred%20Grove%20Resort%20Sohra%2C%20I'd%20like%20to%20check%20availability%20and%20rates%20for%20my%20dates."
+        target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp"><svg width="28" height="28"
+            viewBox="0 0 24 24" fill="currentColor">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg></a>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top"><svg width="24" height="24" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg></button>
+
+    <!-- Hillside Modal -->
+    <div class="modal" id="modal-hillside" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-container"><button class="modal-close" aria-label="Close">&times;</button>
+            <div class="modal-content">
+                <div class="modal-gallery"><img src="room1.png" alt="Hillside Villa"></div>
+                <div class="modal-info">
+                    <h2>Hillside Villas</h2>
+                    <p class="modal-price">From ₹8,200/night</p>
+                    <p>Perched on gentle slopes with commanding views of the Khasi hills. Designed with minimalist
+                        elegance.</p>
+                    <h4>Features</h4>
+                    <ul class="modal-features">
+                        <li>Private balcony with hill views</li>
+                        <li>King-size bed with premium linens</li>
+                        <li>En-suite bathroom with rainfall shower</li>
+                        <li>Seating area for contemplation</li>
+                        <li>Daily housekeeping</li>
+                        <li>Complimentary tea/coffee</li>
+                    </ul><a href="#booking" class="btn btn-primary modal-cta" onclick="closeModal('hillside')">Book This
+                        Villa</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Riverside Modal -->
+    <div class="modal" id="modal-riverside" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-container"><button class="modal-close" aria-label="Close">&times;</button>
+            <div class="modal-content">
+                <div class="modal-gallery"><img src="room2.png" alt="Riverside Villa"></div>
+                <div class="modal-info">
+                    <h2>Riverside Villas</h2>
+                    <p class="modal-price">From ₹15,000/night</p>
+                    <p class="modal-size">~865 sq ft</p>
+                    <p>Our signature accommodations along the riverbank. Fall asleep to flowing water, wake to birdsong.
+                    </p>
+                    <h4>Features</h4>
+                    <ul class="modal-features">
+                        <li>Panoramic mountain & river views</li>
+                        <li>Freestanding soaking bathtub</li>
+                        <li>Spacious private balcony</li>
+                        <li>King-size bed with luxury linens</li>
+                        <li>Separate living area</li>
+                        <li>Premium bathroom amenities</li>
+                        <li>Direct riverfront access</li>
+                        <li>Daily housekeeping & turndown</li>
+                    </ul><a href="#booking" class="btn btn-primary modal-cta" onclick="closeModal('riverside')">Book
+                        This Villa</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
